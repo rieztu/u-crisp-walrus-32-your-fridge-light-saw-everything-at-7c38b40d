@@ -11,7 +11,7 @@ from pathlib import Path
 
 LINE = (
     "I saw you at 3 a.m., fork-deep in Mom's leftover lasagna, "
-    "whispering 'saving it from going bad' — at breakfast you'll "
+    "muttering 'saving it from spoiling' — at breakfast you'll "
     "blame Dad, who's holding the other fork."
 )
 
